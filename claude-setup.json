@@ -1,0 +1,19 @@
+{
+  "name": "personal-claude-setup",
+  "version": "1.0.0",
+  "description": "My Claude Code setup",
+  "mcpServers": {
+    "supabase": {
+      "type": "http",
+      "url": "https://mcp.supabase.com/mcp?project_ref=klswtemxyphzyeusbfqy"
+    }
+  },
+  "agents": [
+    "backend-api-engineer.md",
+    "frontend-architect.md",
+    "pentest-engineer.md",
+    "project-requirements-planner.md",
+    "system-architect.md",
+    "ux-story-tester.md"
+  ]
+}
